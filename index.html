@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo Premium</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+}
+
+/* HEADER */
+
+header{
+background:#000;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+position:sticky;
+top:0;
+z-index:999;
+border-bottom:1px solid #222;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#ffd700;
+}
+
+#search{
+padding:12px;
+width:260px;
+border:none;
+border-radius:10px;
+outline:none;
+font-size:15px;
+}
+
+/* TITULOS */
+
+.section-title{
+font-size:30px;
+margin:35px 20px 15px;
+color:#ffd700;
+}
+
+/* GRID */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+/* TARJETAS */
+
+.card{
+background:#1b1b1b;
+border-radius:15px;
+overflow:hidden;
+transition:0.3s;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+background:#222;
+}
+
+.info{
+padding:15px;
+}
+
+.info h3{
+font-size:18px;
+margin-bottom:10px;
+}
+
+.price{
+font-size:22px;
+color:#00ff88;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+.buy-btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#25D366;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.buy-btn:hover{
+background:#1ebc59;
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:#777;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+.logo{
+font-size:24px;
+}
+
+#search{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">CATÁLOGO PREMIUM</div>
+
+<input type="text" id="search" placeholder="Buscar perfume...">
+
+</header>
+
+<!-- MUJER -->
+
+<h2 class="section-title">Perfumes Mujer</h2>
+
+<div class="container">
+
+<div class="card"><img src="img/yarapink.jpg"><div class="info"><h3>Yara Pink</h3><div class="price">$40.000</div><button class="buy-btn" onclick="buyPerfume('Yara Pink')">Comprar</button></div></div>
+
+<div class="card"><img src="img/yaracandy.jpg"><div class="info"><h3>Yara Candy</h3><div class="price">$66.000</div><button class="buy-btn" onclick="buyPerfume('Yara Candy')">Comprar</button></div></div>
+
+<div class="card"><img src="img/nebras.jpg"><div class="info"><h3>Nebras</h3><div class="price">$64.000</div><button class="buy-btn" onclick="buyPerfume('Nebras')">Comprar</button></div></div>
+
+<div class="card"><img src="img/odysseym.jpg"><div class="info"><h3>Odyssey Marshmallow</h3><div class="price">$57.000</div><button class="buy-btn" onclick="buyPerfume('Odyssey Marshmallow')">Comprar</button></div></div>
+
+<div class="card"><img src="img/mblush.jpg"><div class="info"><h3>Marshmallow Blush</h3><div class="price">$58.000</div><button class="buy-btn" onclick="buyPerfume('Marshmallow Blush')">Comprar</button></div></div>
+
+<div class="card"><img src="img/rouge540.jpg"><div class="info"><h3>Baccarat Rouge 540</h3><div class="price">$135.000</div><button class="buy-btn" onclick="buyPerfume('Baccarat Rouge 540')">Comprar</button></div></div>
+
+<div class="card"><img src="img/eclaire.jpg"><div class="info"><h3>Eclaire Lattafa</h3><div class="price">$54.000</div><button class="buy-btn" onclick="buyPerfume('Eclaire Lattafa')">Comprar</button></div></div>
+
+<div class="card"><img src="img/hawasforher.jpg"><div class="info"><h3>Hawas For Her</h3><div class="price">$64.000</div><button class="buy-btn" onclick="buyPerfume('Hawas For Her')">Comprar</button></div></div>
+
+<div class="card"><img src="img/mayar.jpg"><div class="info"><h3>Mayar</h3><div class="price">$54.000</div><button class="buy-btn" onclick="buyPerfume('Mayar')">Comprar</button></div></div>
+
+<div class="card"><img src="img/cdnwoman.jpg"><div class="info"><h3>Club de Nuit Woman</h3><div class="price">$57.000</div><button class="buy-btn" onclick="buyPerfume('Club de Nuit Woman')">Comprar</button></div></div>
+
+<div class="card"><img src="img/angham.jpg"><div class="info"><h3>Angham</h3><div class="price">$62.000</div><button class="buy-btn" onclick="buyPerfume('Angham')">Comprar</button></div></div>
+
+<div class="card"><img src="img/pinkblush.jpg"><div class="info"><h3>Pink Blush</h3><div class="price">$46.000</div><button class="buy-btn" onclick="buyPerfume('Pink Blush')">Comprar</button></div></div>
+
+<div class="card"><img src="img/vanillatoffee.jpg"><div class="info"><h3>Shaghaf Vanilla Toffee</h3><div class="price">$50.000</div><button class="buy-btn" onclick="buyPerfume('Shaghaf Vanilla Toffee')">Comprar</button></div></div>
+
+<div class="card"><img src="img/caramel.jpg"><div class="info"><h3>Caramel Cascade</h3><div class="price">$46.000</div><button class="buy-btn" onclick="buyPerfume('Caramel Cascade')">Comprar</button></div></div>
+
+<div class="card"><img src="img/kiaanaangel.jpg"><div class="info"><h3>Kiaana Angel</h3><div class="price">$60.000</div><button class="buy-btn" onclick="buyPerfume('Kiaana Angel')">Comprar</button></div></div>
+
+</div>
+
+<!-- HOMBRE -->
+
+<h2 class="section-title">Perfumes Hombre</h2>
+
+<div class="container">
+
+<div class="card"><img src="img/9pmelixir.jpg"><div class="info"><h3>Afnan 9PM Elixir</h3><div class="price">$52.000</div><button class="buy-btn" onclick="buyPerfume('Afnan 9PM Elixir')">Comprar</button></div></div>
+
+<div class="card"><img src="img/turathi.jpg"><div class="info"><h3>Turathi Blue</h3><div class="price">$48.000</div><button class="buy-btn" onclick="buyPerfume('Turathi Blue')">Comprar</button></div></div>
+
+<div class="card"><img src="img/nitrored.jpg"><div class="info"><h3>Nitro Red</h3><div class="price">$55.000</div><button class="buy-btn" onclick="buyPerfume('Nitro Red')">Comprar</button></div></div>
+
+<div class="card"><img src="img/hawasatlantis.jpg"><div class="info"><h3>Hawas Atlantis</h3><div class="price">$49.000</div><button class="buy-btn" onclick="buyPerfume('Hawas Atlantis')">Comprar</button></div></div>
+
+<div class="card"><img src="img/maahir.jpg"><div class="info"><h3>Maahir Legacy</h3><div class="price">$58.000</div><button class="buy-btn" onclick="buyPerfume('Maahir Legacy')">Comprar</button></div></div>
+
+<div class="card"><img src="img/nashama.jpg"><div class="info"><h3>Al Nashama Caprice</h3><div class="price">$82.000</div><button class="buy-btn" onclick="buyPerfume('Al Nashama Caprice')">Comprar</button></div></div>
+
+<div class="card"><img src="img/lemale.jpg"><div class="info"><h3>Le Male JPG</h3><div class="price">$55.000</div><button class="buy-btn" onclick="buyPerfume('Le Male JPG')">Comprar</button></div></div>
+
+<div class="card"><img src="img/qaed.jpg"><div class="info"><h3>Qaed Al Fursan</h3><div class="price">$47.000</div><button class="buy-btn" onclick="buyPerfume('Qaed Al Fursan')">Comprar</button></div></div>
+
+<div class="card"><img src="img/tonka.jpg"><div class="info"><h3>Shaghaf Oud Tonka</h3><div class="price">$55.000</div><button class="buy-btn" onclick="buyPerfume('Shaghaf Oud Tonka')">Comprar</button></div></div>
+
+<div class="card"><img src="img/clubdenuituntold.jpg"><div class="info"><h3>Club de Nuit Untold</h3><div class="price">$58.000</div><button class="buy-btn" onclick="buyPerfume('Club de Nuit Untold')">Comprar</button></div></div>
+
+<div class="card"><img src="img/spectre.jpg"><div class="info"><h3>Spectre Bronzite</h3><div class="price">$52.000</div><button class="buy-btn" onclick="buyPerfume('Spectre Bronzite')">Comprar</button></div></div>
+
+<div class="card"><img src="img/nitroblack.jpg"><div class="info"><h3>Nitro Black</h3><div class="price">$50.000</div><button class="buy-btn" onclick="buyPerfume('Nitro Black')">Comprar</button></div></div>
+
+<div class="card"><img src="img/hayaati.jpg"><div class="info"><h3>Hayaati</h3><div class="price">$64.000</div><button class="buy-btn" onclick="buyPerfume('Hayaati')">Comprar</button></div></div>
+
+<div class="card"><img src="img/lionheart.jpg"><div class="info"><h3>Lionheart Man C.D.N</h3><div class="price">$65.000</div><button class="buy-btn" onclick="buyPerfume('Lionheart Man C.D.N')">Comprar</button></div></div>
+
+<div class="card"><img src="img/paradisefall.jpg"><div class="info"><h3>Paradise Fall JPG</h3><div class="price">$58.000</div><button class="buy-btn" onclick="buyPerfume('Paradise Fall JPG')">Comprar</button></div></div>
+
+</div>
+
+<footer>
+© Catálogo Premium
+</footer>
+
+<script>
+
+function buyPerfume(name){
+
+let phone = "5492644817586";
+
+let message = `Hola, quiero comprar el perfume: ${name}`;
+
+let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+window.open(url, "_blank");
+
+}
+
+/* BUSCADOR */
+
+const searchInput = document.getElementById("search");
+
+searchInput.addEventListener("keyup", function(){
+
+let filter = searchInput.value.toLowerCase();
+
+let cards = document.querySelectorAll(".card");
+
+cards.forEach(card => {
+
+let text = card.innerText.toLowerCase();
+
+if(text.includes(filter)){
+card.style.display = "block";
+}else{
+card.style.display = "none";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
